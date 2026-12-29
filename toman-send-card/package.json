@@ -1,0 +1,13 @@
+{
+  "name": "toman-send-card",
+  "private": true,
+  "scripts": {
+    "start": "python3 -m http.server 8080",
+    "test": "node test/states.js",
+    "format": "prettier --print-width 120 --write card.js card.css demo.js money.js test/states.js"
+  },
+  "devDependencies": {
+    "puppeteer-core": "^26.3.0",
+    "prettier": "^3.10.3"
+  }
+}
