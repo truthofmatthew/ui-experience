@@ -6,6 +6,10 @@ No build step and no framework. Plain HTML, CSS and JavaScript, with three.js fo
 
 **[Live demo](https://truthofmatthew.com/projects/ui/toman-send-card/demo/)** · [Write-up](https://truthofmatthew.com/projects/ui/toman-send-card/)
 
+[![The card in use: notes land as an amount is typed, a pack drops, a tower builds, then the money is sent](docs/demo.gif)](https://truthofmatthew.com/projects/ui/toman-send-card/demo/)
+
+The same recording as a [21-second video](docs/demo.mp4).
+
 ![Six states of the card: confirm, sending, sent, failed, unknown result and offline](docs/states.png)
 
 Notes land one at a time, the lowest first:

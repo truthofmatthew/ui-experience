@@ -10,7 +10,7 @@ Each experience lives in its own folder with its own README. None of them needs 
 | --- | --- | --- |
 | [Toman send card](toman-send-card/) | Type an amount in Iranian toman and the same amount of real banknotes lands beside the number: loose notes, then packs, then a tower. Sending makes the money fly away. | [Live demo](https://truthofmatthew.com/projects/ui/toman-send-card/demo/) · [Write-up](https://truthofmatthew.com/projects/ui/toman-send-card/) |
 
-[![Toman send card showing 500,000,000 toman with five packs of banknotes](toman-send-card/docs/cover.png)](toman-send-card/)
+[![Toman send card in use: notes land as an amount is typed, a pack drops, a tower builds, then the money is sent](toman-send-card/docs/demo.gif)](toman-send-card/)
 
 ## Run one locally
 
